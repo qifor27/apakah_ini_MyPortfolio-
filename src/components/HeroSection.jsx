@@ -20,10 +20,11 @@ export const HeroSection = () => {
             </span>
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-            I create stellar web experiences with modern technologies.
-            Specializing in front-end development, I build interfaces that are
-            both beautiful and functional.
+          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-3">
+            An Information Technology Student passionate about Full-Stack &
+            Backend development, AI agents, and IT infrastructure. Building
+            scalable systems, intelligent automation, and robust cloud
+            solutions.
           </p>
 
           <div className="pt-4 opacity-0 animate-fade-in-delay-4">
