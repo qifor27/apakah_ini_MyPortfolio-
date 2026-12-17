@@ -10,9 +10,9 @@
 
   --color-card: hsl(var(--card));
 
-  --color-muted-foreground: hsl(var(--muted_foreground));
-  --color-secondary: hsl(var(--secodary));
-  --color-secondary-foreground: hsl(var(--secondary_foreground));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
 
   --animate-float: float 6s ease-in-out infinite;
   --animate-pulse-subtle: pulse-subtle 4s ease-in-out infinite;
@@ -97,10 +97,7 @@
     --muted-foreground: 215 20% 65%;
     --secondary: 217 33% 17%;
     --secondary-foreground: 213 31% 91%;
-
   }
-
-  
 
   * {
     @apply border-border;
